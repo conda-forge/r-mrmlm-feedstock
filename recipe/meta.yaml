@@ -3,7 +3,7 @@
 
 package:
   name: r-mrmlm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0f2d3e179b52fc2cb3d52c8b83975b20d8d18eaca30f2f87fa3dfbc3eee65b7c
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
